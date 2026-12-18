@@ -77,6 +77,8 @@ const { block } = Astro.props;
   .facts > div:last-child { border-right: 0; }
   .facts dt { font-size: var(--size-eyebrow); letter-spacing: var(--ls-eyebrow); text-transform: uppercase; color: var(--ink-faint); }
   .facts dd { margin: var(--space-1) 0 0; font-size: var(--size-small); font-weight: var(--weight-medium); }
+  /* Le prix, dernier repère de chaque carte, porte l'accent terracotta. */
+  .facts > div:last-child dd { color: var(--accent); font-weight: var(--weight-semibold); }
   @media (hover: hover) and (pointer: fine) {
     .item img { transition: transform 900ms var(--ease-out); }
     .item:hover img { transform: scale(1.04); }

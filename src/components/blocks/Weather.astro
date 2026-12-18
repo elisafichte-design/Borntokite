@@ -11,6 +11,7 @@ const model = block.model || 92;
       {block.eyebrow && <p class="eyebrow">{block.eyebrow}</p>}
       {block.heading && <h2>{block.heading}</h2>}
     </div>
+    {block.summary && <p class="lead summary" data-reveal="1" data-delay="80">{block.summary}</p>}
     <div class="slot" data-reveal="1" data-delay="120">
       <iframe
         src={`https://www.windguru.cz/widget-fcst-iframe.php?s=${spot}&m=${model}`}
@@ -29,6 +30,7 @@ const model = block.model || 92;
 </section>
 <style>
   h2 { margin-top: var(--space-4); }
+  .summary { margin-top: var(--space-5); color: var(--ink); max-width: 52ch; }
   .slot { margin-top: var(--space-6); }
   .note { margin-top: var(--space-4); font-size: var(--size-small); }
   .live { margin-top: var(--space-5); }

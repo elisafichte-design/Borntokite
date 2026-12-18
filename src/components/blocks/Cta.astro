@@ -1,30 +1,109 @@
 ---
+// Appel à l'action. Deux rendus :
+//  - par défaut, un bouton (WhatsApp si aucun lien n'est donné) ;
+//  - avec "form": true, le micro-formulaire de réservation : prénom, activité,
+//    jour, matin ou après-midi, puis ouverture de WhatsApp avec le message déjà
+//    écrit. Aucun envoi vers un serveur, aucun script tiers. Les libellés et le
+//    modèle de message sont dans ui.booking de chaque pages.<lang>.json.
+// Avec "form" et "image", la photo s'affiche en entier au-dessus du bloc, sans
+// voile : c'est le « dernier appel sur une photo lumineuse ».
 import site from "../../data/site.json";
 import Icon from "../Icon.astro";
-const { block, ui } = Astro.props;
+const { block, ui, index } = Astro.props;
 const message = block.message ? `?text=${encodeURIComponent(block.message)}` : "";
 const href = block.href || `https://wa.me/${site.whatsappClean}${message}`;
 const isWhatsApp = href.startsWith("https://wa.me/");
+const b = ui.booking || {};
+const isForm = Boolean(block.form && ui.booking);
+const fid = `bk${index ?? 0}`;
+const minDate = new Date().toISOString().slice(0, 10);
 ---
-<section class:list={["section", { featured: block.featured, photo: block.image }]}>
-  {block.image && <img class="bg" src={block.image} alt="" width="1600" height="1067" loading="lazy" decoding="async" data-reveal="zoom" />}
-  {block.image && <div class="veil" aria-hidden="true"></div>}
-  <div class="container narrow box" data-reveal="1">
-    {block.icon && <span class="icon"><Icon name={block.icon} size={24} /></span>}
-    {block.eyebrow && <p class="eyebrow">{block.eyebrow}</p>}
-    <h2>{block.title}</h2>
-    {block.body && <p class="muted body">{block.body}</p>}
-    <a
-      class:list={["btn", { "btn--whatsapp": isWhatsApp }]}
-      href={href}
-      target={isWhatsApp ? "_blank" : undefined}
-      rel={isWhatsApp ? "noopener" : undefined}
-    >
-      {isWhatsApp && <img class="wa-icon" src="/whatsapp-logo.svg" alt="" width="20" height="20" aria-hidden="true" />}
-      {block.label || ui.whatsapp}
-    </a>
-  </div>
-</section>
+{isForm ? (
+  <section class:list={["section", "booking", { "has-photo": block.image }]} data-btk-booking-section>
+    {block.image && <img class="photo-top" src={block.image} alt={block.imageAlt || ""} width="1440" height="960" loading="lazy" decoding="async" />}
+    <div class="container narrow box" data-reveal="1">
+      <p class="eyebrow">{block.eyebrow || b.eyebrow}</p>
+      <h2>{block.title || b.title}</h2>
+      <p class="muted body">{block.body || b.body}</p>
+      <form class="bk" data-btk-booking data-wa={site.whatsappClean} data-template={b.template} data-anyday={b.anyday} novalidate>
+        <div class="f">
+          <label for={`${fid}-name`}>{b.name}</label>
+          <input id={`${fid}-name`} name="name" type="text" autocomplete="given-name" maxlength="40" />
+        </div>
+        <div class="f">
+          <label for={`${fid}-act`}>{b.activity}</label>
+          <select id={`${fid}-act`} name="activity">
+            {b.activities.map(([label, value]) => <option value={value}>{label}</option>)}
+          </select>
+        </div>
+        <div class="f">
+          <label for={`${fid}-day`}>{b.day}</label>
+          <input id={`${fid}-day`} name="day" type="date" min={minDate} />
+        </div>
+        <fieldset class="f slot">
+          <legend>{b.slot}</legend>
+          <label class="opt"><input type="radio" name="slot" value={b.morning.toLowerCase()} checked />{b.morning}</label>
+          <label class="opt"><input type="radio" name="slot" value={b.afternoon.toLowerCase()} />{b.afternoon}</label>
+        </fieldset>
+        <button type="submit" class="btn btn--accent submit">
+          <img class="wa-icon" src="/whatsapp-logo.svg" alt="" width="20" height="20" aria-hidden="true" />
+          {b.submit}
+        </button>
+      </form>
+    </div>
+  </section>
+) : (
+  <section class:list={["section", { featured: block.featured, photo: block.image }]}>
+    {block.image && <img class="bg" src={block.image} alt="" width="1600" height="1067" loading="lazy" decoding="async" data-reveal="zoom" />}
+    {block.image && <div class="veil" aria-hidden="true"></div>}
+    <div class="container narrow box" data-reveal="1">
+      {block.icon && <span class="icon"><Icon name={block.icon} size={24} /></span>}
+      {block.eyebrow && <p class="eyebrow">{block.eyebrow}</p>}
+      <h2>{block.title}</h2>
+      {block.body && <p class="muted body">{block.body}</p>}
+      <a
+        class:list={["btn", { "btn--whatsapp": isWhatsApp }]}
+        href={href}
+        target={isWhatsApp ? "_blank" : undefined}
+        rel={isWhatsApp ? "noopener" : undefined}
+      >
+        {isWhatsApp && <img class="wa-icon" src="/whatsapp-logo.svg" alt="" width="20" height="20" aria-hidden="true" />}
+        {block.label || ui.whatsapp}
+      </a>
+    </div>
+  </section>
+)}
+{isForm && (
+  <script is:inline>
+    (function () {
+      if (window.__btkbooking) return;
+      window.__btkbooking = true;
+      document.addEventListener("submit", function (ev) {
+        var f = ev.target;
+        if (!f || !f.hasAttribute || !f.hasAttribute("data-btk-booking")) return;
+        ev.preventDefault();
+        var lang = document.documentElement.lang || "fr";
+        var name = (f.elements.name.value || "").trim();
+        var d = f.elements.day.value;
+        var day = f.getAttribute("data-anyday");
+        if (d) {
+          var p = d.split("-");
+          day = new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(lang, { weekday: "long", day: "numeric", month: "long" });
+        }
+        var slot = (f.querySelector("input[name=slot]:checked") || {}).value || "";
+        var msg = f.getAttribute("data-template")
+          .replace("{name}", name || "…")
+          .replace("{activity}", f.elements.activity.value)
+          .replace("{day}", day)
+          .replace("{slot}", slot);
+        if (!name) msg = msg.replace(/ [^.!?]*…[.!]?/, "");
+        var url = "https://wa.me/" + f.getAttribute("data-wa") + "?text=" + encodeURIComponent(msg);
+        window.open(url, "_blank", "noopener");
+        if (window.gtag) window.gtag("event", "booking_form", { activity: f.elements.activity.value });
+      });
+    })();
+  </script>
+)}
 <style>
   section { position: relative; overflow: hidden; }
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -41,9 +120,32 @@ const isWhatsApp = href.startsWith("https://wa.me/");
   .featured h2, .featured .body { color: var(--bg); }
   .featured .eyebrow { color: var(--line); }
   .featured .btn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
-  .featured .btn--whatsapp { background: var(--whatsapp); color: var(--ink); border-color: var(--whatsapp); }
   .photo .box { border-color: rgba(250, 248, 244, .45); }
   .photo h2, .photo .body { color: var(--bg); }
   .photo .eyebrow { color: var(--line); }
-  .photo .btn:not(.btn--whatsapp) { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+  .photo .btn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+
+  /* Formulaire de réservation, sur le motif carte marine. */
+  .booking { background: var(--motif-carte) right -120px top -60px / 720px auto no-repeat, var(--bg); }
+  .booking.has-photo { background: var(--bg); padding-top: 0; }
+  .photo-top { width: 100%; height: clamp(240px, 42vw, 520px); object-fit: cover; margin-bottom: var(--section-y); }
+  .bk { margin-top: var(--space-6); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4) var(--space-5); }
+  .f { display: grid; gap: var(--space-2); min-width: 0; }
+  .f > label:not(.opt), legend { font-size: var(--size-eyebrow); letter-spacing: var(--ls-eyebrow); text-transform: uppercase; color: var(--ink-faint); font-weight: var(--weight-medium); padding: 0; }
+  input[type="text"], input[type="date"], select {
+    font: inherit; color: var(--ink); background: var(--bg);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 12px 14px; min-height: 48px; width: 100%; -webkit-appearance: none; appearance: none;
+  }
+  select { background-image: linear-gradient(45deg, transparent 50%, var(--ink-faint) 50%), linear-gradient(135deg, var(--ink-faint) 50%, transparent 50%); background-position: calc(100% - 20px) 21px, calc(100% - 15px) 21px; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
+  input:focus, select:focus { outline: none; border-color: var(--ink); }
+  .slot { border: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); align-items: center; }
+  .slot legend { width: 100%; margin-bottom: var(--space-2); }
+  .opt { text-transform: none; letter-spacing: 0; font-size: var(--size-body); color: var(--ink); display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; cursor: pointer; }
+  .opt input { accent-color: var(--accent); width: 18px; height: 18px; margin: 0; }
+  .submit { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-2); cursor: pointer; font: inherit; font-size: var(--size-small); font-weight: var(--weight-semibold); }
+  @media (max-width: 560px) {
+    .bk { grid-template-columns: 1fr; }
+    .submit { justify-self: stretch; justify-content: center; }
+  }
 </style>

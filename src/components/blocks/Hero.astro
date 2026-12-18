@@ -20,8 +20,8 @@ const whatsappHref = `https://wa.me/${site.whatsappClean}`;
     <h1 data-reveal="1" data-delay="380">{block.title}</h1>
     {block.lead && <p class="lead narrow" data-reveal="1" data-delay="520">{block.lead}</p>}
     <div class="actions" data-reveal="1" data-delay="660">
-      {block.cta && <a class="btn btn--onphoto" href={block.cta.href}>{block.cta.label}</a>}
-      {ui?.whatsapp && (
+      {block.cta && <a class:list={["btn", block.cta.accent ? "btn--accent" : "btn--onphoto"]} href={block.cta.href}>{block.cta.label}</a>}
+      {ui?.whatsapp && !block.single && (
         <a class="btn btn--whatsapp" href={whatsappHref} target="_blank" rel="noopener">
           <img class="wa-icon" src="/whatsapp-logo.svg" alt="" width="20" height="20" aria-hidden="true" />
           {ui.whatsapp}
@@ -30,6 +30,28 @@ const whatsappHref = `https://wa.me/${site.whatsappClean}`;
     </div>
   </div>
 </section>
+{block.cta?.href?.startsWith("#") && (
+  <a class="btn btn--accent sticky-book" href={block.cta.href} data-btk-sticky hidden>{ui?.booking?.sticky || block.cta.label}</a>
+)}
+<script is:inline>
+  // Bouton « Réserver » fixe en bas de l'écran sur téléphone : il apparaît une
+  // fois la vidéo passée et s'efface quand un formulaire de réservation est à
+  // l'écran (inutile de le montrer deux fois).
+  (function () {
+    var btn = document.querySelector("[data-btk-sticky]");
+    var hero = document.querySelector(".hero");
+    if (!btn || !hero || !("IntersectionObserver" in window)) return;
+    btn.hidden = false;
+    var heroOut = false, formIn = 0;
+    var sync = function () { btn.classList.toggle("on", heroOut && formIn === 0); };
+    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; sync(); }).observe(hero);
+    var fo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { formIn += e.isIntersecting ? 1 : (e.target.__seen ? -1 : 0); e.target.__seen = e.isIntersecting; });
+      if (formIn < 0) formIn = 0; sync();
+    });
+    document.querySelectorAll("[data-btk-booking-section]").forEach(function (el) { fo.observe(el); });
+  })();
+</script>
 <script is:inline>
   // Vidéo d'accueil : muette, en boucle, sans bouton de lecture. Si le
   // navigateur refuse le démarrage automatique (iPhone en mode économie
@@ -75,4 +97,8 @@ const whatsappHref = `https://wa.me/${site.whatsappClean}`;
   .lead { margin-top: var(--space-4); color: rgba(255, 255, 255, 0.88); max-width: 44ch; }
   .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-5); }
   .btn { text-shadow: none; }
+  .sticky-book { position: fixed; left: var(--gutter); right: var(--gutter); bottom: 14px; z-index: 15; text-align: center; padding-block: 15px;
+                 opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+  .sticky-book.on { opacity: 1; transform: none; pointer-events: auto; }
+  @media (min-width: 761px) { .sticky-book { display: none; } }
 </style>

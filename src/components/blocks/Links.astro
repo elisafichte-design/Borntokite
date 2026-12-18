@@ -1,0 +1,20 @@
+---
+// Ligne « Aussi chez Born To Kite » : de simples liens vers les autres offres,
+// sans conteneur ni photo, séparés par des filets.
+const { block } = Astro.props;
+---
+<section class="links">
+  <div class="container row">
+    {block.eyebrow && <p class="eyebrow">{block.eyebrow}</p>}
+    <ul>
+      {block.items.map((it) => <li><a href={it.href}>{it.label}<span aria-hidden="true"> →</span></a></li>)}
+    </ul>
+  </div>
+</section>
+<style>
+  .links { border-top: 1px solid var(--line); padding-block: var(--space-6); }
+  .row { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3) var(--space-6); }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-6); }
+  a { font-family: var(--font-display); font-size: var(--size-h3); border-bottom: 1px solid var(--line); }
+  @media (max-width: 560px) { ul { flex-direction: column; gap: var(--space-3); } }
+</style>

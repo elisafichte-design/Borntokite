@@ -14,11 +14,16 @@ const { block } = Astro.props;
         </div>
       ))}
     </div>
+    {block.moreHref && <a class="btn btn--ghost more" href={block.moreHref} target="_blank" rel="noopener">{block.moreLabel}</a>}
   </div>
 </section>
 <style>
   h2 { margin-top: var(--space-4); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-3); margin-top: var(--space-6); }
+  /* 2 colonnes sur téléphone, 4 sur ordinateur : la galerie ne doit jamais
+     passer sur une seule colonne, même sur un petit écran. */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); margin-top: var(--space-6); }
+  @media (min-width: 760px) { .grid { grid-template-columns: repeat(4, 1fr); gap: var(--space-3); } }
+  .more { margin-top: var(--space-5); }
   .tile { overflow: hidden; background: var(--surface); }
   .grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
   @media (hover: hover) and (pointer: fine) {
