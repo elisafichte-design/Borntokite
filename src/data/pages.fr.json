@@ -48,14 +48,48 @@
     "footerLegal": "Mentions légales",
     "footerPrivacy": "Confidentialité",
     "consent": {
-      "text": "Les avis Google et la mesure d'audience sont fournis par des services tiers qui déposent des cookies. Le reste du site n'en utilise aucun.",
+      "text": "Avec votre accord, nous mesurons l'audience du site avec Google Analytics, qui dépose des cookies. Le reste du site n'en utilise aucun.",
       "accept": "Accepter",
       "decline": "Refuser"
     },
     "sound": {
       "on": "Activer le son",
       "off": "Couper le son"
-    }
+    },
+    "booking": {
+      "eyebrow": "Réserver",
+      "title": "Choisissez votre session.",
+      "body": "Indiquez l'activité, le jour et le moment : WhatsApp s'ouvre avec votre message déjà écrit. Nous confirmons l'horaire selon le vent.",
+      "name": "Prénom",
+      "activity": "Activité",
+      "day": "Jour",
+      "slot": "Moment",
+      "morning": "Matin",
+      "afternoon": "Après-midi",
+      "activities": [
+        [
+          "Kitesurf",
+          "kitesurf"
+        ],
+        [
+          "Wingfoil",
+          "wingfoil"
+        ],
+        [
+          "Surf",
+          "surf"
+        ],
+        [
+          "Je ne sais pas encore",
+          "kite, wing ou surf (à voir ensemble)"
+        ]
+      ],
+      "submit": "Préparer mon message WhatsApp",
+      "template": "Bonjour Born To Kite ! Je m'appelle {name}. J'aimerais réserver une session de {activity} le {day}, {slot}. Merci !",
+      "anyday": "dès que possible",
+      "sticky": "Réserver"
+    },
+    "footerCookies": "Cookies"
   },
   "pages": [
     {
@@ -73,9 +107,11 @@
           "poster": "/photos/accueil-video-poster.webp",
           "alt": "Session de kitesurf au coucher du soleil, filmée par drone au-dessus du lagon, île Maurice",
           "cta": {
-            "label": "Voir les tarifs",
-            "href": "/tarifs/"
-          }
+            "label": "Réserver ma session",
+            "href": "#reserver",
+            "accent": true
+          },
+          "single": true
         },
         {
           "type": "sectionnav",
@@ -86,8 +122,12 @@
               "label": "Nos cours"
             },
             {
-              "href": "/tarifs/",
-              "label": "Tarifs"
+              "id": "avis",
+              "label": "Avis"
+            },
+            {
+              "id": "reserver",
+              "label": "Réserver"
             },
             {
               "id": "meteo",
@@ -98,20 +138,8 @@
               "label": "Galerie"
             },
             {
-              "id": "avis",
-              "label": "Avis"
-            },
-            {
               "id": "faq",
               "label": "Questions"
-            },
-            {
-              "href": "/tarifs/#shoot",
-              "label": "Shoot ton ride"
-            },
-            {
-              "href": "/carte-cadeau/",
-              "label": "Cadeau"
             }
           ]
         },
@@ -127,27 +155,10 @@
               "label": "note sur Google"
             },
             {
-              "value": "2026",
-              "label": "ouverture de l'école"
+              "value": "176",
+              "label": "avis sur Google"
             }
           ]
-        },
-        {
-          "type": "prose",
-          "eyebrow": "Notre histoire",
-          "title": "Une école locale, familiale, et passionnée.",
-          "body": [
-            "Bienvenue à l'île Maurice ! Born To Kite est une école locale et familiale qui a vu le jour en janvier 2026. Professeur de kite depuis plus de dix ans, mon objectif est simple : vous transmettre ma passion dans la bonne humeur, la bienveillance, et dans des conditions de sécurité maximale.",
-            "Venez vous évader dans les eaux turquoises de l'île Maurice en pratiquant un sport hors du commun, fort en sensations, et vivre une expérience qui vous ressemble.",
-            "Nous sommes situés au sud de l'île Maurice, principalement sur le lagon du Morne, mais selon la météo, nous pouvons nous déplacer ailleurs dans cette région pour vous offrir les meilleures conditions."
-          ]
-        },
-        {
-          "type": "image",
-          "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
-          "alt": "Kitesurfeur en silhouette au coucher de soleil sur le lagon du Morne, île Maurice",
-          "width": 1600,
-          "height": 1067
         },
         {
           "type": "cards",
@@ -226,116 +237,6 @@
           "lead": "Selon les prévisions, plusieurs spots dans le sud de l'île sont possibles, pour trouver toujours les meilleures conditions."
         },
         {
-          "type": "image",
-          "image": "/photos/kitesurf-saut-ciel-le-morne.webp",
-          "alt": "Kitesurfeur en plein saut au-dessus du lagon, île Maurice",
-          "width": 1440,
-          "height": 960
-        },
-        {
-          "type": "weather",
-          "eyebrow": "Météo & vent",
-          "heading": "Les conditions en direct sur le Morne.",
-          "spot": 118,
-          "loadLabel": "Afficher les prévisions Windguru",
-          "note": "Le module affiche AROME-FR 2,5 km pour une prévision locale détaillée à court terme. Pour les prévisions plus longues, consultez",
-          "liveLabel": "La météo en direct avec Ritik",
-          "liveHref": "https://www.instagram.com/born_to_kite_/",
-          "id": "meteo"
-        },
-        {
-          "type": "gallery",
-          "eyebrow": "Galerie",
-          "heading": "Le lagon, la glisse, les sourires.",
-          "items": [
-            {
-              "image": "/photos/galerie-briefing-eleves-le-morne.webp",
-              "alt": "Briefing des élèves avant la session, plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-eleves-dans-le-lagon.webp",
-              "alt": "Élèves dans le lagon peu profond du Morne"
-            },
-            {
-              "image": "/photos/galerie-moniteur-dans-le-lagon.webp",
-              "alt": "Moniteur de Born To Kite dans le lagon du Morne"
-            },
-            {
-              "image": "/photos/galerie-preparation-de-l-aile.webp",
-              "alt": "Préparation de l'aile de wingfoil sur la plage"
-            },
-            {
-              "image": "/photos/galerie-materiel-sur-la-plage.webp",
-              "alt": "Gonflage de l'aile de kitesurf sur la plage du Morne, île Maurice"
-            },
-            {
-              "image": "/photos/galerie-surfeur-au-couchant.webp",
-              "alt": "Surfeur au coucher de soleil, côte sud de l'île Maurice"
-            },
-            {
-              "image": "/photos/galerie-eleve-kite-lagon-du-morne.webp",
-              "alt": "Élève en cours de kitesurf dans le lagon du Morne"
-            },
-            {
-              "image": "/photos/galerie-eleve-pilote-son-aile.webp",
-              "alt": "Élève pilotant son aile dans le lagon du Morne"
-            },
-            {
-              "image": "/photos/galerie-depart-a-l-eau-avec-le-moniteur.webp",
-              "alt": "Départ à l'eau accompagné par le moniteur, lagon du Morne"
-            },
-            {
-              "image": "/photos/galerie-moniteur-guide-une-eleve.webp",
-              "alt": "Le moniteur guide une élève sur la planche, lagon du Morne"
-            },
-            {
-              "image": "/photos/galerie-groupe-devant-le-morne.webp",
-              "alt": "Groupe d'élèves et de moniteurs devant la montagne du Morne"
-            },
-            {
-              "image": "/photos/galerie-aile-rouge-sur-la-plage.webp",
-              "alt": "Aile de kitesurf rouge posée sur la plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-mise-en-place-de-l-aile.webp",
-              "alt": "Mise en place de l'aile sur la plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-football-sur-la-plage-du-morne.webp",
-              "alt": "Partie de football sur la plage du Morne en fin de journée"
-            },
-            {
-              "image": "/photos/galerie-pause-sur-la-plage-du-morne.webp",
-              "alt": "Pause sur la plage du Morne entre deux sessions"
-            },
-            {
-              "image": "/photos/galerie-moniteur-et-son-fils-le-morne.webp",
-              "alt": "Un moniteur de Born To Kite et son fils sur le spot du Morne"
-            },
-            {
-              "image": "/photos/galerie-eleve-et-monitrice-le-morne.webp",
-              "alt": "Élève et monitrice devant la montagne du Morne"
-            },
-            {
-              "image": "/photos/galerie-apres-la-session-le-morne.webp",
-              "alt": "Élève et moniteur après la session, plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-aile-gonflee-sur-la-plage.webp",
-              "alt": "Aile de kitesurf gonflée sur la plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-avant-la-mise-a-l-eau.webp",
-              "alt": "Discussion avant la mise à l'eau, plage du Morne"
-            },
-            {
-              "image": "/photos/galerie-briefing-au-sol-le-morne.webp",
-              "alt": "Briefing au sol avec le moniteur, plage du Morne"
-            }
-          ],
-          "id": "galerie"
-        },
-        {
           "type": "reviews",
           "eyebrow": "Avis clients",
           "heading": "Ce que disent nos élèves.",
@@ -371,6 +272,117 @@
           "liveLabel": "Afficher les avis Google en direct"
         },
         {
+          "type": "prose",
+          "eyebrow": "Notre histoire",
+          "title": "Une école locale, familiale, et passionnée.",
+          "body": [
+            "Bienvenue à l'île Maurice ! Born To Kite est une école locale et familiale qui a vu le jour en janvier 2026. Professeur de kite depuis plus de dix ans, mon objectif est simple : vous transmettre ma passion dans la bonne humeur, la bienveillance, et dans des conditions de sécurité maximale.",
+            "Venez vous évader dans les eaux turquoises de l'île Maurice en pratiquant un sport hors du commun, fort en sensations, et vivre une expérience qui vous ressemble.",
+            "Nous sommes situés au sud de l'île Maurice, principalement sur le lagon du Morne, mais selon la météo, nous pouvons nous déplacer ailleurs dans cette région pour vous offrir les meilleures conditions."
+          ]
+        },
+        {
+          "type": "image",
+          "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
+          "alt": "Kitesurfeur en silhouette au coucher de soleil sur le lagon du Morne, île Maurice",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "type": "cta",
+          "form": true,
+          "id": "reserver"
+        },
+        {
+          "type": "weather",
+          "eyebrow": "Météo & vent",
+          "heading": "Les conditions en direct sur le Morne.",
+          "spot": 118,
+          "loadLabel": "Afficher les prévisions Windguru",
+          "note": "Le module affiche AROME-FR 2,5 km pour une prévision locale détaillée à court terme. Pour les prévisions plus longues, consultez",
+          "liveLabel": "La météo en direct avec Ritik",
+          "liveHref": "https://www.instagram.com/born_to_kite_/",
+          "id": "meteo",
+          "summary": "Le vent souffle généralement de 7 h à 18 h 30 et il est plus fort en début d'après-midi. Il dépend aussi de la marée : il monte avec la marée montante."
+        },
+        {
+          "type": "gallery",
+          "eyebrow": "Galerie",
+          "heading": "Le lagon, la glisse, les sourires.",
+          "items": [
+            {
+              "image": "/photos/galerie-preparation-de-l-aile.webp",
+              "alt": "Préparation de l'aile de wingfoil sur la plage"
+            },
+            {
+              "image": "/photos/galerie-surfeur-au-couchant.webp",
+              "alt": "Surfeur au coucher de soleil, côte sud de l'île Maurice"
+            },
+            {
+              "image": "/photos/galerie-depart-a-l-eau-avec-le-moniteur.webp",
+              "alt": "Départ à l'eau accompagné par le moniteur, lagon du Morne"
+            },
+            {
+              "image": "/photos/galerie-aile-rouge-sur-la-plage.webp",
+              "alt": "Aile de kitesurf rouge posée sur la plage du Morne"
+            },
+            {
+              "image": "/photos/galerie-briefing-au-sol-le-morne.webp",
+              "alt": "Briefing au sol avec le moniteur, plage du Morne"
+            },
+            {
+              "image": "/photos/galerie-groupe-devant-le-morne.webp",
+              "alt": "Groupe d'élèves et de moniteurs devant la montagne du Morne"
+            },
+            {
+              "image": "/photos/galerie-apres-la-session-le-morne.webp",
+              "alt": "Élève et moniteur après la session, plage du Morne"
+            },
+            {
+              "image": "/photos/galerie-mise-en-place-de-l-aile.webp",
+              "alt": "Mise en place de l'aile sur la plage du Morne"
+            },
+            {
+              "image": "/photos/galerie-bebe-au-bord-du-lagon.webp",
+              "alt": "Une maman et son bébé au bord du lagon du Morne, ailes de kite dans le ciel"
+            },
+            {
+              "image": "/photos/galerie-saut-grab-kitesurf.webp",
+              "alt": "Kitesurfeur en plein saut, la main sur sa planche"
+            },
+            {
+              "image": "/photos/galerie-surf-rame-dans-les-vagues.webp",
+              "alt": "Surfeur qui rame vers la vague, côte sud de l'île Maurice",
+              "position": "48% center"
+            },
+            {
+              "image": "/photos/galerie-sortie-de-l-eau-sourire.webp",
+              "alt": "Kitesurfeur souriant à la sortie de l'eau, planche sous le bras"
+            },
+            {
+              "image": "/photos/galerie-t-shirts-born-to-kite.webp",
+              "alt": "Trois personnes en t-shirts Born To Kite face à la mer, île Maurice",
+              "position": "center 62%"
+            },
+            {
+              "image": "/photos/galerie-wingfoil-devant-le-morne.webp",
+              "alt": "Wingfoiler sur le lagon devant la montagne du Morne"
+            },
+            {
+              "image": "/photos/galerie-crystal-rock-lagon.webp",
+              "alt": "Crystal Rock au milieu du lagon turquoise"
+            },
+            {
+              "image": "/photos/excursion-dauphin-au-large-ile-maurice.webp",
+              "alt": "Aileron de dauphin à la surface, au large de l'île Maurice",
+              "position": "70% center"
+            }
+          ],
+          "id": "galerie",
+          "moreLabel": "Plus de photos sur Instagram",
+          "moreHref": "https://www.instagram.com/born_to_kite_/"
+        },
+        {
           "type": "cta",
           "title": "Offrez une session de kite.",
           "body": "Une carte cadeau Born To Kite, c'est offrir un souvenir sur le lagon du Morne — cours, stage, ou session VIP, à choisir selon l'envie.",
@@ -380,20 +392,16 @@
           "image": "/photos/banc-de-sable-lagon-le-morne.webp"
         },
         {
-          "type": "prose",
-          "eyebrow": "Au-delà du kite",
-          "title": "Excursions & visites guidées",
-          "body": [
-            "Au-delà du kite, nous proposons aussi des excursions en bateau et des visites guidées de l'île — au gré de vos envies et du nombre de participants. Tarifs sur demande, à ajuster selon le programme souhaité."
-          ]
-        },
-        {
           "type": "faq",
           "heading": "Questions fréquentes.",
           "items": [
             {
               "q": "Quel niveau faut-il pour commencer le kitesurf ?",
               "a": "Aucun niveau requis — nos cours débutent par la théorie et la manipulation de l'aile à terre avant d'aller dans l'eau. Pas besoin de savoir nager : on a pied partout dans le lagon. Être à l'aise dans l'eau reste un plus."
+            },
+            {
+              "q": "À partir de quel âge les enfants peuvent-ils apprendre le kitesurf ?",
+              "a": "Dès 7 à 8 ans, selon le poids de l'enfant. Il n'y a pas d'âge maximum."
             },
             {
               "q": "Combien de temps pour apprendre à naviguer seul ?",
@@ -418,7 +426,28 @@
           "type": "cta",
           "title": "Prêt à voler sur l'eau ?",
           "body": "Écrivez-nous sur WhatsApp ou suivez nos sessions sur Instagram — réponse rapide garantie.",
-          "image": "/photos/montagne-du-morne-vue-du-lagon.webp"
+          "image": "/photos/kitesurf-saut-ciel-le-morne.webp",
+          "form": true,
+          "id": "reserver-fin",
+          "imageAlt": "Kitesurfeur en plein saut au-dessus du lagon, île Maurice"
+        },
+        {
+          "type": "links",
+          "eyebrow": "Aussi chez Born To Kite",
+          "items": [
+            {
+              "label": "Excursions",
+              "href": "/excursions/"
+            },
+            {
+              "label": "Leçons VIP en bateau",
+              "href": "/lecons-vip-bateau/"
+            },
+            {
+              "label": "Shoot ton ride",
+              "href": "/tarifs/#shoot"
+            }
+          ]
         }
       ],
       "promo": {
@@ -427,7 +456,21 @@
         "text": "Coaching individuel avec casque BB Talkin — retour vocal en temps réel sur l'eau. Bientôt disponible.",
         "label": "Me prévenir au lancement",
         "message": "Bonjour Born To Kite ! Le coaching individuel avec BB Talkin m'intéresse, prévenez-moi quand c'est disponible.",
-        "close": "Fermer"
+        "close": "Fermer",
+        "active": false
+      },
+      "_v2_removed": {
+        "note": "Blocs retirés de l'accueil en v2 (texte conservé ici, rien n'est perdu).",
+        "blocks": [
+          {
+            "type": "prose",
+            "eyebrow": "Au-delà du kite",
+            "title": "Excursions & visites guidées",
+            "body": [
+              "Au-delà du kite, nous proposons aussi des excursions en bateau et des visites guidées de l'île — au gré de vos envies et du nombre de participants. Tarifs sur demande, à ajuster selon le programme souhaité."
+            ]
+          }
+        ]
       }
     },
     {

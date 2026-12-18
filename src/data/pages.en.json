@@ -48,14 +48,48 @@
     "footerLegal": "Legal notice",
     "footerPrivacy": "Privacy",
     "consent": {
-      "text": "The Google reviews and our audience measurement are provided by third-party services that set cookies. The rest of the site uses none.",
+      "text": "With your consent, we measure site traffic with Google Analytics, which sets cookies. The rest of the site uses none.",
       "accept": "Accept",
       "decline": "Decline"
     },
     "sound": {
       "on": "Turn sound on",
       "off": "Turn sound off"
-    }
+    },
+    "booking": {
+      "eyebrow": "Book",
+      "title": "Choose your session.",
+      "body": "Pick your activity, day and time of day: WhatsApp opens with your message already written. We confirm the time depending on the wind.",
+      "name": "First name",
+      "activity": "Activity",
+      "day": "Day",
+      "slot": "Time of day",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "activities": [
+        [
+          "Kitesurfing",
+          "kitesurfing"
+        ],
+        [
+          "Wingfoiling",
+          "wingfoiling"
+        ],
+        [
+          "Surfing",
+          "surfing"
+        ],
+        [
+          "Not sure yet",
+          "kite, wing or surf (to discuss)"
+        ]
+      ],
+      "submit": "Prepare my WhatsApp message",
+      "template": "Hello Born To Kite! My name is {name}. I'd like to book a {activity} session on {day}, {slot}. Thanks!",
+      "anyday": "as soon as possible",
+      "sticky": "Book"
+    },
+    "footerCookies": "Cookies"
   },
   "pages": [
     {
@@ -73,9 +107,11 @@
           "poster": "/photos/accueil-video-poster.webp",
           "alt": "Kitesurf session at sunset, filmed by drone above the lagoon, Mauritius",
           "cta": {
-            "label": "See prices",
-            "href": "/en/tarifs/"
-          }
+            "label": "Book a session",
+            "href": "#reserver",
+            "accent": true
+          },
+          "single": true
         },
         {
           "type": "sectionnav",
@@ -86,8 +122,12 @@
               "label": "Our lessons"
             },
             {
-              "href": "/en/tarifs/",
-              "label": "Prices"
+              "id": "avis",
+              "label": "Reviews"
+            },
+            {
+              "id": "reserver",
+              "label": "Book"
             },
             {
               "id": "meteo",
@@ -98,20 +138,8 @@
               "label": "Gallery"
             },
             {
-              "id": "avis",
-              "label": "Reviews"
-            },
-            {
               "id": "faq",
               "label": "Questions"
-            },
-            {
-              "href": "/en/tarifs/#shoot",
-              "label": "Shoot your ride"
-            },
-            {
-              "href": "/en/carte-cadeau/",
-              "label": "Gift card"
             }
           ]
         },
@@ -127,27 +155,10 @@
               "label": "Google rating"
             },
             {
-              "value": "2026",
-              "label": "school opened"
+              "value": "176",
+              "label": "Google reviews"
             }
           ]
-        },
-        {
-          "type": "prose",
-          "eyebrow": "Our story",
-          "title": "A local, family-run school built on passion.",
-          "body": [
-            "Welcome to Mauritius! Born To Kite is a local, family-run school founded in January 2026. I have taught kitesurfing for more than ten years, and my goal is simple: to share my passion with patience, a friendly atmosphere and the highest possible level of safety.",
-            "Escape into the turquoise waters of Mauritius, discover an exciting sport and enjoy an experience shaped around you.",
-            "We are based in the south of Mauritius, mainly on Le Morne lagoon. Depending on the weather, we can move to another spot in the area to give you the best possible conditions."
-          ]
-        },
-        {
-          "type": "image",
-          "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
-          "alt": "Kitesurfer silhouetted at sunset on Le Morne lagoon, Mauritius",
-          "width": 1600,
-          "height": 1067
         },
         {
           "type": "cards",
@@ -226,116 +237,6 @@
           "lead": "Depending on the forecast, we can choose between several spots in the south of the island to find the best conditions."
         },
         {
-          "type": "image",
-          "image": "/photos/kitesurf-saut-ciel-le-morne.webp",
-          "alt": "Kitesurfer mid-jump above the lagoon, Mauritius",
-          "width": 1440,
-          "height": 960
-        },
-        {
-          "type": "weather",
-          "eyebrow": "Weather & wind",
-          "heading": "Live conditions at Le Morne.",
-          "spot": 118,
-          "loadLabel": "Show the Windguru forecast",
-          "note": "The module displays AROME-FR 2.5 km for a detailed local short-range forecast. For longer-range forecasts, visit",
-          "liveLabel": "Live weather updates with Ritik",
-          "liveHref": "https://www.instagram.com/born_to_kite_/",
-          "id": "meteo"
-        },
-        {
-          "type": "gallery",
-          "eyebrow": "Gallery",
-          "heading": "The lagoon, the ride and the smiles.",
-          "items": [
-            {
-              "image": "/photos/galerie-briefing-eleves-le-morne.webp",
-              "alt": "Student briefing before a session on Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-eleves-dans-le-lagon.webp",
-              "alt": "Students in the shallow waters of Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-moniteur-dans-le-lagon.webp",
-              "alt": "Born To Kite instructor in Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-preparation-de-l-aile.webp",
-              "alt": "Preparing a wingfoil wing on the beach"
-            },
-            {
-              "image": "/photos/galerie-materiel-sur-la-plage.webp",
-              "alt": "Inflating a kitesurf kite on Le Morne beach, Mauritius"
-            },
-            {
-              "image": "/photos/galerie-surfeur-au-couchant.webp",
-              "alt": "Surfer at sunset on the south coast of Mauritius"
-            },
-            {
-              "image": "/photos/galerie-eleve-kite-lagon-du-morne.webp",
-              "alt": "Student during a kitesurf lesson in Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-eleve-pilote-son-aile.webp",
-              "alt": "Student flying her kite in Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-depart-a-l-eau-avec-le-moniteur.webp",
-              "alt": "Water start with the instructor, Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-moniteur-guide-une-eleve.webp",
-              "alt": "The instructor guiding a student on the board, Le Morne lagoon"
-            },
-            {
-              "image": "/photos/galerie-groupe-devant-le-morne.webp",
-              "alt": "Group of students and instructors in front of Le Morne mountain"
-            },
-            {
-              "image": "/photos/galerie-aile-rouge-sur-la-plage.webp",
-              "alt": "Red kite laid out on Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-mise-en-place-de-l-aile.webp",
-              "alt": "Setting up the kite on Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-football-sur-la-plage-du-morne.webp",
-              "alt": "A game of football on Le Morne beach at the end of the day"
-            },
-            {
-              "image": "/photos/galerie-pause-sur-la-plage-du-morne.webp",
-              "alt": "A break on Le Morne beach between sessions"
-            },
-            {
-              "image": "/photos/galerie-moniteur-et-son-fils-le-morne.webp",
-              "alt": "A Born To Kite instructor and his son at the Le Morne spot"
-            },
-            {
-              "image": "/photos/galerie-eleve-et-monitrice-le-morne.webp",
-              "alt": "Student and instructor in front of Le Morne mountain"
-            },
-            {
-              "image": "/photos/galerie-apres-la-session-le-morne.webp",
-              "alt": "Student and instructor after the session, Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-aile-gonflee-sur-la-plage.webp",
-              "alt": "Inflated kite on Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-avant-la-mise-a-l-eau.webp",
-              "alt": "Talking things through before going in, Le Morne beach"
-            },
-            {
-              "image": "/photos/galerie-briefing-au-sol-le-morne.webp",
-              "alt": "Ground briefing with the instructor, Le Morne beach"
-            }
-          ],
-          "id": "galerie"
-        },
-        {
           "type": "reviews",
           "eyebrow": "Guest reviews",
           "heading": "What our students say.",
@@ -371,6 +272,117 @@
           "liveLabel": "Show live Google reviews"
         },
         {
+          "type": "prose",
+          "eyebrow": "Our story",
+          "title": "A local, family-run school built on passion.",
+          "body": [
+            "Welcome to Mauritius! Born To Kite is a local, family-run school founded in January 2026. I have taught kitesurfing for more than ten years, and my goal is simple: to share my passion with patience, a friendly atmosphere and the highest possible level of safety.",
+            "Escape into the turquoise waters of Mauritius, discover an exciting sport and enjoy an experience shaped around you.",
+            "We are based in the south of Mauritius, mainly on Le Morne lagoon. Depending on the weather, we can move to another spot in the area to give you the best possible conditions."
+          ]
+        },
+        {
+          "type": "image",
+          "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
+          "alt": "Kitesurfer silhouetted at sunset on Le Morne lagoon, Mauritius",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "type": "cta",
+          "form": true,
+          "id": "reserver"
+        },
+        {
+          "type": "weather",
+          "eyebrow": "Weather & wind",
+          "heading": "Live conditions at Le Morne.",
+          "spot": 118,
+          "loadLabel": "Show the Windguru forecast",
+          "note": "The module displays AROME-FR 2.5 km for a detailed local short-range forecast. For longer-range forecasts, visit",
+          "liveLabel": "Live weather updates with Ritik",
+          "liveHref": "https://www.instagram.com/born_to_kite_/",
+          "id": "meteo",
+          "summary": "The wind generally blows from 7:00 am to 6:30 pm and is stronger in the early afternoon. It also depends on the tide and increases as the tide rises."
+        },
+        {
+          "type": "gallery",
+          "eyebrow": "Gallery",
+          "heading": "The lagoon, the ride and the smiles.",
+          "items": [
+            {
+              "image": "/photos/galerie-preparation-de-l-aile.webp",
+              "alt": "Preparing a wingfoil wing on the beach"
+            },
+            {
+              "image": "/photos/galerie-surfeur-au-couchant.webp",
+              "alt": "Surfer at sunset on the south coast of Mauritius"
+            },
+            {
+              "image": "/photos/galerie-depart-a-l-eau-avec-le-moniteur.webp",
+              "alt": "Water start with the instructor, Le Morne lagoon"
+            },
+            {
+              "image": "/photos/galerie-aile-rouge-sur-la-plage.webp",
+              "alt": "Red kite laid out on Le Morne beach"
+            },
+            {
+              "image": "/photos/galerie-briefing-au-sol-le-morne.webp",
+              "alt": "Ground briefing with the instructor, Le Morne beach"
+            },
+            {
+              "image": "/photos/galerie-groupe-devant-le-morne.webp",
+              "alt": "Group of students and instructors in front of Le Morne mountain"
+            },
+            {
+              "image": "/photos/galerie-apres-la-session-le-morne.webp",
+              "alt": "Student and instructor after the session, Le Morne beach"
+            },
+            {
+              "image": "/photos/galerie-mise-en-place-de-l-aile.webp",
+              "alt": "Setting up the kite on Le Morne beach"
+            },
+            {
+              "image": "/photos/galerie-bebe-au-bord-du-lagon.webp",
+              "alt": "A mother and her baby by the Le Morne lagoon, kites in the sky"
+            },
+            {
+              "image": "/photos/galerie-saut-grab-kitesurf.webp",
+              "alt": "Kitesurfer mid-jump, grabbing the board"
+            },
+            {
+              "image": "/photos/galerie-surf-rame-dans-les-vagues.webp",
+              "alt": "Surfer paddling into a wave, south coast of Mauritius",
+              "position": "48% center"
+            },
+            {
+              "image": "/photos/galerie-sortie-de-l-eau-sourire.webp",
+              "alt": "Smiling kitesurfer coming out of the water, board under the arm"
+            },
+            {
+              "image": "/photos/galerie-t-shirts-born-to-kite.webp",
+              "alt": "Three people in Born To Kite t-shirts facing the sea, Mauritius",
+              "position": "center 62%"
+            },
+            {
+              "image": "/photos/galerie-wingfoil-devant-le-morne.webp",
+              "alt": "Wingfoiler on the lagoon below Le Morne mountain"
+            },
+            {
+              "image": "/photos/galerie-crystal-rock-lagon.webp",
+              "alt": "Crystal Rock in the middle of the turquoise lagoon"
+            },
+            {
+              "image": "/photos/excursion-dauphin-au-large-ile-maurice.webp",
+              "alt": "Dolphin fin breaking the surface off Mauritius",
+              "position": "70% center"
+            }
+          ],
+          "id": "galerie",
+          "moreLabel": "More photos on Instagram",
+          "moreHref": "https://www.instagram.com/born_to_kite_/"
+        },
+        {
           "type": "cta",
           "title": "Give someone a kitesurfing session.",
           "body": "A Born To Kite gift card gives someone a lasting memory on Le Morne lagoon. Choose a lesson, a multi-day course or a VIP session.",
@@ -380,20 +392,16 @@
           "image": "/photos/banc-de-sable-lagon-le-morne.webp"
         },
         {
-          "type": "prose",
-          "eyebrow": "Beyond kitesurfing",
-          "title": "Excursions & guided tours",
-          "body": [
-            "Alongside kitesurfing, we also offer boat trips and guided tours of the island, adapted to your interests and group size. Prices are available on request and depend on the programme."
-          ]
-        },
-        {
           "type": "faq",
           "heading": "Frequently asked questions.",
           "items": [
             {
               "q": "What level do I need to start kitesurfing?",
               "a": "No previous experience is required. Lessons begin with theory and kite handling on land before entering the water. You don't need to be able to swim: you can stand everywhere in the lagoon. Being comfortable in the water is a plus."
+            },
+            {
+              "q": "From what age can children learn to kitesurf?",
+              "a": "From 7 to 8 years old, depending on the child's weight. There is no upper age limit."
             },
             {
               "q": "How long does it take to ride independently?",
@@ -418,7 +426,28 @@
           "type": "cta",
           "title": "Ready to fly over the water?",
           "body": "Message us on WhatsApp or follow our sessions on Instagram. We reply quickly.",
-          "image": "/photos/montagne-du-morne-vue-du-lagon.webp"
+          "image": "/photos/kitesurf-saut-ciel-le-morne.webp",
+          "form": true,
+          "id": "reserver-fin",
+          "imageAlt": "Kitesurfer mid-jump above the lagoon, Mauritius"
+        },
+        {
+          "type": "links",
+          "eyebrow": "Also at Born To Kite",
+          "items": [
+            {
+              "label": "Excursions",
+              "href": "/en/excursions/"
+            },
+            {
+              "label": "VIP boat lessons",
+              "href": "/en/lecons-vip-bateau/"
+            },
+            {
+              "label": "Shoot your ride",
+              "href": "/en/tarifs/#shoot"
+            }
+          ]
         }
       ],
       "promo": {
@@ -427,7 +456,21 @@
         "text": "One-on-one coaching with the BB Talkin headset — real-time voice feedback on the water. Coming soon.",
         "label": "Notify me at launch",
         "message": "Hello Born To Kite! I'm interested in one-on-one coaching with BB Talkin — please let me know when it's available.",
-        "close": "Close"
+        "close": "Close",
+        "active": false
+      },
+      "_v2_removed": {
+        "note": "Blocs retirés de l'accueil en v2 (texte conservé ici, rien n'est perdu).",
+        "blocks": [
+          {
+            "type": "prose",
+            "eyebrow": "Beyond kitesurfing",
+            "title": "Excursions & guided tours",
+            "body": [
+              "Alongside kitesurfing, we also offer boat trips and guided tours of the island, adapted to your interests and group size. Prices are available on request and depend on the programme."
+            ]
+          }
+        ]
       }
     },
     {
