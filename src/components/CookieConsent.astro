@@ -1,7 +1,8 @@
 ---
-// Bandeau de consentement. Deux services en dépendent : le module d'avis
-// Google (Elfsight) et Google Analytics (mesure d'audience), qui déposent
-// chacun leurs propres cookies. Rien d'autre sur le site n'en pose — pas
+// Bandeau de consentement. Depuis la v2 (décembre 2026), seul Google Analytics
+// (mesure d'audience) en dépend : les avis sont affichés en texte, le module
+// Elfsight n'est plus chargé (site.json, elfsightReviewsApp vide). Le lien
+// « Cookies » du pied de page permet de changer d'avis à tout moment. Rien d'autre sur le site n'en pose — pas
 // de vidéo intégrée, pas d'iframe Calendly. Sans accord explicite du
 // visiteur, aucun des deux scripts n'est jamais chargé : le refus est
 // l'état par défaut, y compris si le visiteur ferme la page sans répondre.
@@ -81,10 +82,21 @@ const needsConsent = Boolean(app || ga4Id);
       document.addEventListener("click", function (ev) {
         var target = ev.target;
         if (!target || !target.closest) return;
+        // Lien « Cookies » en bas de page : on efface le choix et on rouvre le
+        // bandeau. Si Analytics était déjà chargé, un refus recharge la page
+        // pour qu'il ne tourne plus.
+        if (target.closest("[data-btk-consent-reset]")) {
+          var was = null;
+          try { was = localStorage.getItem(KEY); localStorage.removeItem(KEY); } catch (e) {}
+          window.__btkWasYes = was === "yes";
+          var bb = banner(); if (bb) bb.hidden = false;
+          return;
+        }
         var el = target.closest("[data-btk-consent]");
         if (!el) return;
         var value = el.getAttribute("data-btk-consent");
         try { localStorage.setItem(KEY, value); } catch (e) {}
+        if (value === "no" && (window.__btkWasYes || loaded)) { location.reload(); return; }
         apply(value);
       });
     })();
@@ -112,9 +124,11 @@ const needsConsent = Boolean(app || ga4Id);
   .txt { flex: 1 1 320px; font-size: var(--size-small); }
   .acts { display: flex; gap: var(--space-3); flex: none; }
   .acts .btn { padding: 10px 16px; font-size: var(--size-small); }
+  /* Sur téléphone, un bandeau compact pour ne pas masquer le premier écran. */
   @media (max-width: 560px) {
-    .inner { gap: var(--space-3); }
-    .acts { width: 100%; }
-    .acts .btn { flex: 1; text-align: center; }
+    .inner { gap: var(--space-2) var(--space-3); padding-block: var(--space-3); flex-wrap: nowrap; align-items: center; }
+    .txt { flex: 1 1 auto; font-size: 0.72rem; line-height: 1.4; }
+    .acts { flex-direction: column; gap: var(--space-2); }
+    .acts .btn { padding: 8px 12px; font-size: 0.72rem; text-align: center; }
   }
 </style>

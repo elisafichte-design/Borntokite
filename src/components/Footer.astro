@@ -44,7 +44,10 @@ const mapsUrl = site.sameAs?.find((url) => url.includes("maps.google"));
   </div>
   <div class="container legal">
     <p class="faint">© {year} {site.name}</p>
-    <p><a href={`${base}/mentions-legales/`}>{ui.footerLegal}</a></p>
+    <p class="legal-links">
+      <a href={`${base}/mentions-legales/`}>{ui.footerLegal}</a>
+      {ui.footerCookies && <button type="button" class="cookie-link" data-btk-consent-reset>{ui.footerCookies}</button>}
+    </p>
   </div>
 </footer>
 <style>
@@ -59,6 +62,8 @@ const mapsUrl = site.sameAs?.find((url) => url.includes("maps.google"));
   .footer-wa { margin-top: var(--space-4); }
   .footer-wa .wa-icon { width: 20px; }
   .contact-links { margin-top: var(--space-4); }
+  .legal-links { display: flex; gap: var(--space-5); }
+  .cookie-link { font: inherit; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--line); padding: 0; cursor: pointer; }
   .legal { display: flex; justify-content: space-between; gap: var(--space-4); margin-top: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--line); font-size: var(--size-small); }
   @media (max-width: 560px) {
     .legal { align-items: flex-start; flex-direction: column; }
