@@ -12,16 +12,19 @@ const { block } = Astro.props;
   </div>
 </section>
 <style>
-  .band { border-block: 1px solid var(--line); background: var(--motif-carte) left -80px center / 640px auto no-repeat; }
+  /* v2 : la bande des chiffres sur fond bleu nuit, chiffres en crème. */
+  .band { border-block: 1px solid var(--ink); background: var(--ink); }
+  .band .v { color: var(--bg); }
+  .band .l { color: var(--line); }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); }
-  .cell { padding: var(--space-6) var(--space-4); border-right: 1px solid var(--line); }
+  .cell { padding: var(--space-6) var(--space-4); border-right: 1px solid var(--ink-muted); }
   .cell:first-child { padding-left: 0; }
   .cell:last-child { border-right: 0; }
   .v { font-family: var(--font-display); font-size: var(--size-stat); line-height: 1; letter-spacing: var(--ls-display); }
   .l { font-size: var(--size-small); margin-top: var(--space-2); }
   @media (max-width: 760px) {
     .grid { grid-template-columns: 1fr; }
-    .cell { padding-inline: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+    .cell { padding-inline: 0; border-right: 0; border-bottom: 1px solid var(--ink-muted); }
     .cell:last-child { border-bottom: 0; }
   }
 </style>

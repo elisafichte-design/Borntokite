@@ -53,7 +53,7 @@ const minDate = new Date().toISOString().slice(0, 10);
     </div>
   </section>
 ) : (
-  <section class:list={["section", { featured: block.featured, photo: block.image }]}>
+  <section class:list={["section", { featured: block.featured, photo: block.image, light: block.veil === "light" }]}>
     {block.image && <img class="bg" src={block.image} alt="" width="1600" height="1067" loading="lazy" decoding="async" data-reveal="zoom" />}
     {block.image && <div class="veil" aria-hidden="true"></div>}
     <div class="container narrow box" data-reveal="1">
@@ -124,6 +124,9 @@ const minDate = new Date().toISOString().slice(0, 10);
   .photo h2, .photo .body { color: var(--bg); }
   .photo .eyebrow { color: var(--line); }
   .photo .btn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+  /* Voile léger : la photo reste lumineuse, seul le côté du texte est assombri. */
+  .light .veil { background: linear-gradient(90deg, rgba(9, 17, 26, .78) 0%, rgba(9, 17, 26, .45) 50%, rgba(9, 17, 26, .08) 100%); }
+  @media (max-width: 760px) { .light .veil { background: linear-gradient(180deg, rgba(9, 17, 26, .5), rgba(9, 17, 26, .72)); } }
 
   /* Formulaire de réservation, sur le motif carte marine. */
   .booking { background: var(--motif-carte) right -120px top -60px / 720px auto no-repeat, var(--bg); }
