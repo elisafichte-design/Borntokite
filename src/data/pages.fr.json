@@ -48,7 +48,7 @@
     "footerLegal": "Mentions légales",
     "footerPrivacy": "Confidentialité",
     "consent": {
-      "text": "Avec votre accord, nous mesurons l'audience du site avec Google Analytics, qui dépose des cookies. Le reste du site n'en utilise aucun.",
+      "text": "Les avis Google et la mesure d'audience sont fournis par des services tiers qui déposent des cookies. Le reste du site n'en utilise aucun.",
       "accept": "Accepter",
       "decline": "Refuser"
     },
@@ -122,10 +122,6 @@
               "label": "Nos cours"
             },
             {
-              "id": "avis",
-              "label": "Avis"
-            },
-            {
               "id": "reserver",
               "label": "Réserver"
             },
@@ -136,6 +132,10 @@
             {
               "id": "galerie",
               "label": "Galerie"
+            },
+            {
+              "id": "avis",
+              "label": "Avis"
             },
             {
               "id": "faq",
@@ -237,41 +237,6 @@
           "lead": "Selon les prévisions, plusieurs spots dans le sud de l'île sont possibles, pour trouver toujours les meilleures conditions."
         },
         {
-          "type": "reviews",
-          "eyebrow": "Avis clients",
-          "heading": "Ce que disent nos élèves.",
-          "source": "5/5 sur Google, avis reproduits mot pour mot.",
-          "sourceLabel": "Voir tous les avis sur Google",
-          "items": [
-            {
-              "author": "Salfati Serge",
-              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
-            },
-            {
-              "author": "Mélouna Tifra",
-              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
-            },
-            {
-              "author": "Noria Laplace",
-              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
-            },
-            {
-              "author": "Alan Morel",
-              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
-            },
-            {
-              "author": "Kenneth L",
-              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
-            },
-            {
-              "author": "Ariyana Erdogan",
-              "text": "Expérience incroyable. Merci merci merci"
-            }
-          ],
-          "id": "avis",
-          "liveLabel": "Afficher les avis Google en direct"
-        },
-        {
           "type": "prose",
           "eyebrow": "Notre histoire",
           "title": "Une école locale, familiale, et passionnée.",
@@ -304,6 +269,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel et Dengel avec leur équipement de kite",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo sur la plage du Morne, avec chapeau de soleil et lunettes",
+              "position": "center 65%"
             }
           ],
           "id": "equipe"
@@ -408,6 +379,41 @@
           "id": "galerie",
           "moreLabel": "Plus de photos sur Instagram",
           "moreHref": "https://www.instagram.com/born_to_kite_/"
+        },
+        {
+          "type": "reviews",
+          "eyebrow": "Avis clients",
+          "heading": "Ce que disent nos élèves.",
+          "source": "5/5 sur Google, avis reproduits mot pour mot.",
+          "sourceLabel": "Voir tous les avis sur Google",
+          "items": [
+            {
+              "author": "Salfati Serge",
+              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
+            },
+            {
+              "author": "Mélouna Tifra",
+              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
+            },
+            {
+              "author": "Noria Laplace",
+              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
+            },
+            {
+              "author": "Alan Morel",
+              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
+            },
+            {
+              "author": "Kenneth L",
+              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
+            },
+            {
+              "author": "Ariyana Erdogan",
+              "text": "Expérience incroyable. Merci merci merci"
+            }
+          ],
+          "id": "avis",
+          "liveLabel": "Afficher les avis Google en direct"
         },
         {
           "type": "cta",
@@ -2046,6 +2052,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel et Dengel avec leur équipement de kite",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo sur la plage du Morne, avec chapeau de soleil et lunettes",
+              "position": "center 65%"
             }
           ]
         },

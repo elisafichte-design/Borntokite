@@ -48,7 +48,7 @@
     "footerLegal": "Legal notice",
     "footerPrivacy": "Privacy",
     "consent": {
-      "text": "With your consent, we measure site traffic with Google Analytics, which sets cookies. The rest of the site uses none.",
+      "text": "The Google reviews and our audience measurement are provided by third-party services that set cookies. The rest of the site uses none.",
       "accept": "Accept",
       "decline": "Decline"
     },
@@ -122,10 +122,6 @@
               "label": "Our lessons"
             },
             {
-              "id": "avis",
-              "label": "Reviews"
-            },
-            {
               "id": "reserver",
               "label": "Book"
             },
@@ -136,6 +132,10 @@
             {
               "id": "galerie",
               "label": "Gallery"
+            },
+            {
+              "id": "avis",
+              "label": "Reviews"
             },
             {
               "id": "faq",
@@ -237,41 +237,6 @@
           "lead": "Depending on the forecast, we can choose between several spots in the south of the island to find the best conditions."
         },
         {
-          "type": "reviews",
-          "eyebrow": "Guest reviews",
-          "heading": "What our students say.",
-          "source": "5/5 on Google, reviews shown in their original language.",
-          "sourceLabel": "See all reviews on Google",
-          "items": [
-            {
-              "author": "Salfati Serge",
-              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
-            },
-            {
-              "author": "Mélouna Tifra",
-              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
-            },
-            {
-              "author": "Noria Laplace",
-              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
-            },
-            {
-              "author": "Alan Morel",
-              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
-            },
-            {
-              "author": "Kenneth L",
-              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
-            },
-            {
-              "author": "Ariyana Erdogan",
-              "text": "Expérience incroyable. Merci merci merci"
-            }
-          ],
-          "id": "avis",
-          "liveLabel": "Show live Google reviews"
-        },
-        {
           "type": "prose",
           "eyebrow": "Our story",
           "title": "A local, family-run school built on passion.",
@@ -304,6 +269,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel and Dengel with their kitesurfing equipment",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo on the beach at Le Morne, with sun hat and sunglasses",
+              "position": "center 65%"
             }
           ],
           "id": "equipe"
@@ -408,6 +379,41 @@
           "id": "galerie",
           "moreLabel": "More photos on Instagram",
           "moreHref": "https://www.instagram.com/born_to_kite_/"
+        },
+        {
+          "type": "reviews",
+          "eyebrow": "Guest reviews",
+          "heading": "What our students say.",
+          "source": "5/5 on Google, reviews shown in their original language.",
+          "sourceLabel": "See all reviews on Google",
+          "items": [
+            {
+              "author": "Salfati Serge",
+              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
+            },
+            {
+              "author": "Mélouna Tifra",
+              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
+            },
+            {
+              "author": "Noria Laplace",
+              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
+            },
+            {
+              "author": "Alan Morel",
+              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
+            },
+            {
+              "author": "Kenneth L",
+              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
+            },
+            {
+              "author": "Ariyana Erdogan",
+              "text": "Expérience incroyable. Merci merci merci"
+            }
+          ],
+          "id": "avis",
+          "liveLabel": "Show live Google reviews"
         },
         {
           "type": "cta",
@@ -1917,6 +1923,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel and Dengel with their kitesurfing equipment",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo on the beach at Le Morne, with sun hat and sunglasses",
+              "position": "center 65%"
             }
           ]
         },

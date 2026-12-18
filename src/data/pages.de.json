@@ -48,7 +48,7 @@
     "footerLegal": "Impressum",
     "footerPrivacy": "Datenschutz",
     "consent": {
-      "text": "Mit deiner Zustimmung messen wir die Besucherzahlen mit Google Analytics, das Cookies setzt. Der Rest der Website verwendet keine.",
+      "text": "Die Google-Bewertungen und die Reichweitenmessung stammen von Drittanbietern, die Cookies setzen. Der Rest der Website verwendet keine Cookies.",
       "accept": "Akzeptieren",
       "decline": "Ablehnen"
     },
@@ -122,10 +122,6 @@
               "label": "Unsere Kurse"
             },
             {
-              "id": "avis",
-              "label": "Bewertungen"
-            },
-            {
               "id": "reserver",
               "label": "Buchen"
             },
@@ -136,6 +132,10 @@
             {
               "id": "galerie",
               "label": "Galerie"
+            },
+            {
+              "id": "avis",
+              "label": "Bewertungen"
             },
             {
               "id": "faq",
@@ -237,41 +237,6 @@
           "lead": "Je nach Vorhersage wählen wir zwischen mehreren Spots im Süden der Insel, um die besten Bedingungen zu finden."
         },
         {
-          "type": "reviews",
-          "eyebrow": "Gästebewertungen",
-          "heading": "Das sagen unsere Schüler.",
-          "source": "5/5 auf Google, Bewertungen in der jeweiligen Originalsprache wiedergegeben.",
-          "sourceLabel": "Alle Bewertungen auf Google ansehen",
-          "items": [
-            {
-              "author": "Salfati Serge",
-              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
-            },
-            {
-              "author": "Mélouna Tifra",
-              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
-            },
-            {
-              "author": "Noria Laplace",
-              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
-            },
-            {
-              "author": "Alan Morel",
-              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
-            },
-            {
-              "author": "Kenneth L",
-              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
-            },
-            {
-              "author": "Ariyana Erdogan",
-              "text": "Expérience incroyable. Merci merci merci"
-            }
-          ],
-          "id": "avis",
-          "liveLabel": "Google-Bewertungen live anzeigen"
-        },
-        {
           "type": "prose",
           "eyebrow": "Unsere Geschichte",
           "title": "Eine lokale, familiengeführte Schule mit echter Leidenschaft.",
@@ -304,6 +269,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel und Dengel mit ihrer Kitesurf-Ausrüstung",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo am Strand von Le Morne, mit Sonnenhut und Sonnenbrille",
+              "position": "center 65%"
             }
           ],
           "id": "equipe"
@@ -408,6 +379,41 @@
           "id": "galerie",
           "moreLabel": "Mehr Fotos auf Instagram",
           "moreHref": "https://www.instagram.com/born_to_kite_/"
+        },
+        {
+          "type": "reviews",
+          "eyebrow": "Gästebewertungen",
+          "heading": "Das sagen unsere Schüler.",
+          "source": "5/5 auf Google, Bewertungen in der jeweiligen Originalsprache wiedergegeben.",
+          "sourceLabel": "Alle Bewertungen auf Google ansehen",
+          "items": [
+            {
+              "author": "Salfati Serge",
+              "text": "Après un premier apprentissage du kite surfing, grâce à un coach expérimenté et pédagogue, j'ai pu kiter seul et prendre du plaisir. Avec un tel professeur, vous atteindrez rapidement le niveau et le label « Born to Kite »."
+            },
+            {
+              "author": "Mélouna Tifra",
+              "text": "Super séance de Kite avec Ritik ! Mon copain et moi avons fais un cours en duo ! C'était génial de pouvoir partager ça ensemble. Le spot de Kit est vraiment trop beau ! Ritik est un super coach, vous pouvez lui faire confiance les yeux fermés. On se sera bien amusé ! On reviendra sans hésitation"
+            },
+            {
+              "author": "Noria Laplace",
+              "text": "J'ai passé un super moment avec Ritik, il est patient et très pédagogue ! Très bonne ambiance, on a bien rigolé, mention spéciale à ses 3 garçons !"
+            },
+            {
+              "author": "Alan Morel",
+              "text": "Super école de kite ! Très professionnels et aussi vraiment super sympa !!! Je recommande à 100%"
+            },
+            {
+              "author": "Kenneth L",
+              "text": "École de kitesurf locale, apprentissage dans la bonne humeur et la détente."
+            },
+            {
+              "author": "Ariyana Erdogan",
+              "text": "Expérience incroyable. Merci merci merci"
+            }
+          ],
+          "id": "avis",
+          "liveLabel": "Google-Bewertungen live anzeigen"
         },
         {
           "type": "cta",
@@ -1917,6 +1923,12 @@
               "image": "/photos/equipe-angel-dengel-le-morne.webp",
               "alt": "Angel und Dengel mit ihrer Kitesurf-Ausrüstung",
               "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo am Strand von Le Morne, mit Sonnenhut und Sonnenbrille",
+              "position": "center 65%"
             }
           ]
         },
