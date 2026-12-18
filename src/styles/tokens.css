@@ -33,7 +33,9 @@
   --ink-muted: #4a5560;   /* paragraphes, texte secondaire — 7,2:1 */
   --ink-faint: #7a6f5c;   /* surtitres, détails de tarif — 4,7:1 */
   --accent: #b4532a;      /* terracotta, trois éléments par écran maximum */
-  --whatsapp: #25d366;    /* couleur de marque, réservée aux CTA WhatsApp */
+  --whatsapp: #25d366;    /* couleur de marque, réservée au petit logo WhatsApp */
+  /* Motif carte marine (lignes de profondeur), repris de la carte du spot. */
+  --motif-carte: url("/motif-carte.svg");
 
   /* Voile du hero : 4 arrêts. Voile haut pour le logo, fenêtre claire au
      tiers pour laisser respirer la photo, assombrissement en pied pour le texte. */
@@ -51,13 +53,13 @@
   --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  --size-h1: clamp(1.95rem, 5.4vw, 3.6rem);
-  --size-h2: clamp(1.55rem, 3vw, 2.3rem);
+  --size-h1: clamp(2.15rem, 6vw, 4rem);
+  --size-h2: clamp(1.7rem, 3.4vw, 2.6rem);
   --size-h3: clamp(1.15rem, 1.6vw, 1.35rem);
   --size-lead: 1.0625rem;
   --size-body: 0.95rem;
   --size-small: 0.8125rem;
-  --size-eyebrow: 0.625rem;
+  --size-eyebrow: 0.72rem;
   --size-stat: clamp(2.2rem, 3.6vw, 3rem);
 
   --lh-tight: 1.05;
@@ -202,16 +204,16 @@ html[data-anim] [data-reveal="wipe"]:not([data-shown]) {
 .btn:active { opacity: var(--opacity-active); }
 .btn--ghost { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn--ghost:hover { color: var(--ink); border-color: var(--ink); opacity: 1; }
+/* v2 : le vert WhatsApp se limite au petit logo, le bouton reste en encre. */
 .btn--whatsapp {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  background: var(--whatsapp);
-  color: var(--ink);
-  border-color: var(--whatsapp);
 }
-.btn--whatsapp:hover { color: var(--ink); border-color: var(--whatsapp); }
+/* Le bouton de réservation porte l'accent terracotta. */
+.btn--accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn--accent:hover { color: #fff; border-color: var(--accent); }
 .wa-icon {
   width: 20px;
   height: 20px;
@@ -244,4 +246,9 @@ html[data-anim] [data-reveal="wipe"]:not([data-shown]) {
     clip-path: none;
   }
   header, .secnav { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  /* v2 : barres du haut opaques sur téléphone, le texte ne passe plus derrière. */
+  header, .secnav { background: var(--bg) !important; }
+  /* Tant que le bandeau cookies est affiché, on remonte le contenu du hero
+     pour que le bouton de réservation reste visible. */
+  html:has(#btk-consent:not([hidden])) .hero .inner { padding-bottom: 120px; }
 }
