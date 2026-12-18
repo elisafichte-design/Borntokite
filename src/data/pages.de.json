@@ -155,7 +155,7 @@
               "label": "Google-Bewertung"
             },
             {
-              "value": "176",
+              "value": "179",
               "label": "Google-Bewertungen"
             }
           ]
@@ -282,6 +282,33 @@
           ]
         },
         {
+          "type": "cards",
+          "variant": "people",
+          "eyebrow": "Das Team",
+          "heading": "Das Team von Born To Kite.",
+          "items": [
+            {
+              "title": "Ritik",
+              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
+              "alt": "Ritik, Lehrer bei Born To Kite, beim Kitesurfen am Le Morne",
+              "position": "center 35%"
+            },
+            {
+              "title": "Elisa",
+              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
+              "alt": "Elisa beim Kitesurfen am Le Morne",
+              "position": "center 45%"
+            },
+            {
+              "title": "Angel et Dengel",
+              "image": "/photos/equipe-angel-dengel-le-morne.webp",
+              "alt": "Angel und Dengel mit ihrer Kitesurf-Ausrüstung",
+              "position": "center 42%"
+            }
+          ],
+          "id": "equipe"
+        },
+        {
           "type": "image",
           "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
           "alt": "Kitesurfer als Silhouette bei Sonnenuntergang auf der Lagune von Le Morne, Mauritius",
@@ -389,7 +416,8 @@
           "label": "Gutschein entdecken",
           "href": "/de/carte-cadeau/",
           "eyebrow": "Gutschein",
-          "image": "/photos/banc-de-sable-lagon-le-morne.webp"
+          "image": "/photos/le-morne-vu-du-ciel-ile-maurice.webp",
+          "veil": "light"
         },
         {
           "type": "faq",

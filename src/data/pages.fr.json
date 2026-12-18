@@ -155,7 +155,7 @@
               "label": "note sur Google"
             },
             {
-              "value": "176",
+              "value": "179",
               "label": "avis sur Google"
             }
           ]
@@ -282,6 +282,33 @@
           ]
         },
         {
+          "type": "cards",
+          "variant": "people",
+          "eyebrow": "L'équipe",
+          "heading": "Les visages de Born To Kite.",
+          "items": [
+            {
+              "title": "Ritik",
+              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
+              "alt": "Ritik, moniteur de Born To Kite, en kitesurf au Morne",
+              "position": "center 35%"
+            },
+            {
+              "title": "Elisa",
+              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
+              "alt": "Elisa en kitesurf au Morne",
+              "position": "center 45%"
+            },
+            {
+              "title": "Angel et Dengel",
+              "image": "/photos/equipe-angel-dengel-le-morne.webp",
+              "alt": "Angel et Dengel avec leur équipement de kite",
+              "position": "center 42%"
+            }
+          ],
+          "id": "equipe"
+        },
+        {
           "type": "image",
           "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
           "alt": "Kitesurfeur en silhouette au coucher de soleil sur le lagon du Morne, île Maurice",
@@ -389,7 +416,8 @@
           "label": "Découvrir la carte cadeau",
           "href": "/carte-cadeau/",
           "eyebrow": "Carte cadeau",
-          "image": "/photos/banc-de-sable-lagon-le-morne.webp"
+          "image": "/photos/le-morne-vu-du-ciel-ile-maurice.webp",
+          "veil": "light"
         },
         {
           "type": "faq",

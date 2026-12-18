@@ -155,7 +155,7 @@
               "label": "Google rating"
             },
             {
-              "value": "176",
+              "value": "179",
               "label": "Google reviews"
             }
           ]
@@ -282,6 +282,33 @@
           ]
         },
         {
+          "type": "cards",
+          "variant": "people",
+          "eyebrow": "The team",
+          "heading": "Meet the Born To Kite team.",
+          "items": [
+            {
+              "title": "Ritik",
+              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
+              "alt": "Ritik, Born To Kite instructor, kitesurfing at Le Morne",
+              "position": "center 35%"
+            },
+            {
+              "title": "Elisa",
+              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
+              "alt": "Elisa kitesurfing at Le Morne",
+              "position": "center 45%"
+            },
+            {
+              "title": "Angel et Dengel",
+              "image": "/photos/equipe-angel-dengel-le-morne.webp",
+              "alt": "Angel and Dengel with their kitesurfing equipment",
+              "position": "center 42%"
+            }
+          ],
+          "id": "equipe"
+        },
+        {
           "type": "image",
           "image": "/photos/kitesurf-coucher-de-soleil-ile-maurice.webp",
           "alt": "Kitesurfer silhouetted at sunset on Le Morne lagoon, Mauritius",
@@ -389,7 +416,8 @@
           "label": "Discover the gift card",
           "href": "/en/carte-cadeau/",
           "eyebrow": "Gift card",
-          "image": "/photos/banc-de-sable-lagon-le-morne.webp"
+          "image": "/photos/le-morne-vu-du-ciel-ile-maurice.webp",
+          "veil": "light"
         },
         {
           "type": "faq",
