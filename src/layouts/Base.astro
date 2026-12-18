@@ -47,7 +47,7 @@ const fullTitle = slug === "" ? `${site.name} — ${title}` : `${title} | ${site
   </head>
   <body>
     <a class="skip" href="#main">{ui.skipToContent}</a>
-    {promo && <PromoBanner promo={promo} />}
+    {promo && promo.active !== false && <PromoBanner promo={promo} />}
     <Header lang={lang} slug={slug} nav={nav} ui={ui} />
     <main id="main"><slot /></main>
     <Footer lang={lang} slug={slug} nav={nav} ui={ui} />
