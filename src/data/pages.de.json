@@ -138,8 +138,16 @@
               "label": "Bewertungen"
             },
             {
+              "id": "carte-cadeau",
+              "label": "Gutschein"
+            },
+            {
               "id": "faq",
               "label": "Fragen"
+            },
+            {
+              "href": "/de/tarifs/#shoot",
+              "label": "Shoot your ride"
             }
           ]
         },
@@ -424,7 +432,8 @@
           "href": "/de/carte-cadeau/",
           "eyebrow": "Gutschein",
           "image": "/photos/le-morne-vu-du-ciel-ile-maurice.webp",
-          "veil": "light"
+          "veil": "light",
+          "id": "carte-cadeau"
         },
         {
           "type": "faq",
