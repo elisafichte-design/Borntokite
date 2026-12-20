@@ -26,12 +26,12 @@
       "label": "Excursions"
     },
     {
-      "slug": "l-ecole",
-      "label": "L'école"
+      "slug": "meteo",
+      "label": "Météo"
     },
     {
-      "slug": "meteo",
-      "label": "Météo en direct"
+      "slug": "l-ecole",
+      "label": "Notre histoire"
     },
     {
       "slug": "contact",
@@ -118,7 +118,7 @@
           "label": "Sections de la page",
           "items": [
             {
-              "id": "disciplines",
+              "id": "ecole",
               "label": "L'école"
             },
             {
@@ -159,6 +159,50 @@
               "label": "avis sur Google"
             }
           ]
+        },
+        {
+          "type": "prose",
+          "eyebrow": "Notre histoire",
+          "title": "Une école locale, familiale, et passionnée.",
+          "body": [
+            "Bienvenue à l'île Maurice ! Born To Kite est une école locale et familiale qui a vu le jour en janvier 2026. Professeur de kite depuis plus de dix ans, mon objectif est simple : vous transmettre ma passion dans la bonne humeur, la bienveillance, et dans des conditions de sécurité maximale.",
+            "Venez vous évader dans les eaux turquoises de l'île Maurice en pratiquant un sport hors du commun, fort en sensations, et vivre une expérience qui vous ressemble.",
+            "Nous sommes situés au sud de l'île Maurice, principalement sur le lagon du Morne, mais selon la météo, nous pouvons nous déplacer ailleurs dans cette région pour vous offrir les meilleures conditions."
+          ],
+          "id": "ecole"
+        },
+        {
+          "type": "cards",
+          "variant": "people",
+          "eyebrow": "L'équipe",
+          "heading": "Les visages de Born To Kite.",
+          "items": [
+            {
+              "title": "Ritik",
+              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
+              "alt": "Ritik, moniteur de Born To Kite, en kitesurf au Morne",
+              "position": "center 35%"
+            },
+            {
+              "title": "Elisa",
+              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
+              "alt": "Elisa en kitesurf au Morne",
+              "position": "center 45%"
+            },
+            {
+              "title": "Angel et Dengel",
+              "image": "/photos/equipe-angel-dengel-le-morne.webp",
+              "alt": "Angel et Dengel avec leur équipement de kite",
+              "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo sur la plage du Morne, avec chapeau de soleil et lunettes",
+              "position": "center 65%"
+            }
+          ],
+          "id": "equipe"
         },
         {
           "type": "cards",
@@ -235,49 +279,6 @@
           ],
           "id": "disciplines",
           "lead": "Selon les prévisions, plusieurs spots dans le sud de l'île sont possibles, pour trouver toujours les meilleures conditions."
-        },
-        {
-          "type": "prose",
-          "eyebrow": "Notre histoire",
-          "title": "Une école locale, familiale, et passionnée.",
-          "body": [
-            "Bienvenue à l'île Maurice ! Born To Kite est une école locale et familiale qui a vu le jour en janvier 2026. Professeur de kite depuis plus de dix ans, mon objectif est simple : vous transmettre ma passion dans la bonne humeur, la bienveillance, et dans des conditions de sécurité maximale.",
-            "Venez vous évader dans les eaux turquoises de l'île Maurice en pratiquant un sport hors du commun, fort en sensations, et vivre une expérience qui vous ressemble.",
-            "Nous sommes situés au sud de l'île Maurice, principalement sur le lagon du Morne, mais selon la météo, nous pouvons nous déplacer ailleurs dans cette région pour vous offrir les meilleures conditions."
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "people",
-          "eyebrow": "L'équipe",
-          "heading": "Les visages de Born To Kite.",
-          "items": [
-            {
-              "title": "Ritik",
-              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
-              "alt": "Ritik, moniteur de Born To Kite, en kitesurf au Morne",
-              "position": "center 35%"
-            },
-            {
-              "title": "Elisa",
-              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
-              "alt": "Elisa en kitesurf au Morne",
-              "position": "center 45%"
-            },
-            {
-              "title": "Angel et Dengel",
-              "image": "/photos/equipe-angel-dengel-le-morne.webp",
-              "alt": "Angel et Dengel avec leur équipement de kite",
-              "position": "center 42%"
-            },
-            {
-              "title": "Pablo",
-              "image": "/photos/equipe-pablo-le-morne.webp",
-              "alt": "Pablo sur la plage du Morne, avec chapeau de soleil et lunettes",
-              "position": "center 65%"
-            }
-          ],
-          "id": "equipe"
         },
         {
           "type": "image",

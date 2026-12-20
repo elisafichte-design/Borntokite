@@ -26,12 +26,12 @@
       "label": "Excursions"
     },
     {
-      "slug": "l-ecole",
-      "label": "The school"
+      "slug": "meteo",
+      "label": "Weather"
     },
     {
-      "slug": "meteo",
-      "label": "Live weather"
+      "slug": "l-ecole",
+      "label": "Our story"
     },
     {
       "slug": "contact",
@@ -118,7 +118,7 @@
           "label": "Page sections",
           "items": [
             {
-              "id": "disciplines",
+              "id": "ecole",
               "label": "The school"
             },
             {
@@ -159,6 +159,50 @@
               "label": "Google reviews"
             }
           ]
+        },
+        {
+          "type": "prose",
+          "eyebrow": "Our story",
+          "title": "A local, family-run school built on passion.",
+          "body": [
+            "Welcome to Mauritius! Born To Kite is a local, family-run school founded in January 2026. I have taught kitesurfing for more than ten years, and my goal is simple: to share my passion with patience, a friendly atmosphere and the highest possible level of safety.",
+            "Escape into the turquoise waters of Mauritius, discover an exciting sport and enjoy an experience shaped around you.",
+            "We are based in the south of Mauritius, mainly on Le Morne lagoon. Depending on the weather, we can move to another spot in the area to give you the best possible conditions."
+          ],
+          "id": "ecole"
+        },
+        {
+          "type": "cards",
+          "variant": "people",
+          "eyebrow": "The team",
+          "heading": "Meet the Born To Kite team.",
+          "items": [
+            {
+              "title": "Ritik",
+              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
+              "alt": "Ritik, Born To Kite instructor, kitesurfing at Le Morne",
+              "position": "center 35%"
+            },
+            {
+              "title": "Elisa",
+              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
+              "alt": "Elisa kitesurfing at Le Morne",
+              "position": "center 45%"
+            },
+            {
+              "title": "Angel et Dengel",
+              "image": "/photos/equipe-angel-dengel-le-morne.webp",
+              "alt": "Angel and Dengel with their kitesurfing equipment",
+              "position": "center 42%"
+            },
+            {
+              "title": "Pablo",
+              "image": "/photos/equipe-pablo-le-morne.webp",
+              "alt": "Pablo on the beach at Le Morne, with sun hat and sunglasses",
+              "position": "center 65%"
+            }
+          ],
+          "id": "equipe"
         },
         {
           "type": "cards",
@@ -235,49 +279,6 @@
           ],
           "id": "disciplines",
           "lead": "Depending on the forecast, we can choose between several spots in the south of the island to find the best conditions."
-        },
-        {
-          "type": "prose",
-          "eyebrow": "Our story",
-          "title": "A local, family-run school built on passion.",
-          "body": [
-            "Welcome to Mauritius! Born To Kite is a local, family-run school founded in January 2026. I have taught kitesurfing for more than ten years, and my goal is simple: to share my passion with patience, a friendly atmosphere and the highest possible level of safety.",
-            "Escape into the turquoise waters of Mauritius, discover an exciting sport and enjoy an experience shaped around you.",
-            "We are based in the south of Mauritius, mainly on Le Morne lagoon. Depending on the weather, we can move to another spot in the area to give you the best possible conditions."
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "people",
-          "eyebrow": "The team",
-          "heading": "Meet the Born To Kite team.",
-          "items": [
-            {
-              "title": "Ritik",
-              "image": "/photos/equipe-ritik-kitesurf-le-morne.webp",
-              "alt": "Ritik, Born To Kite instructor, kitesurfing at Le Morne",
-              "position": "center 35%"
-            },
-            {
-              "title": "Elisa",
-              "image": "/photos/equipe-elisa-kitesurf-le-morne.webp",
-              "alt": "Elisa kitesurfing at Le Morne",
-              "position": "center 45%"
-            },
-            {
-              "title": "Angel et Dengel",
-              "image": "/photos/equipe-angel-dengel-le-morne.webp",
-              "alt": "Angel and Dengel with their kitesurfing equipment",
-              "position": "center 42%"
-            },
-            {
-              "title": "Pablo",
-              "image": "/photos/equipe-pablo-le-morne.webp",
-              "alt": "Pablo on the beach at Le Morne, with sun hat and sunglasses",
-              "position": "center 65%"
-            }
-          ],
-          "id": "equipe"
         },
         {
           "type": "image",
